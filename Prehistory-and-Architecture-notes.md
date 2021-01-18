@@ -18,7 +18,7 @@ a IoT-Dipstick project is a sample of the development of an approach to monitor 
 
 ## Solution
 so How to reach it:
-1. Serverless - cloud "functions"
+1. Serverless - a cloud in general and cloud functions in particular
 1. Frontendless - already presented interfaces around a user like installed software on the phone like Alice from Yandex
 1. Fieldless - ESP8266 as a Wi-Fi enabled Arduino friendly board
 
